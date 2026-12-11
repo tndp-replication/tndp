@@ -1,0 +1,21 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.egg-info/
+
+# Local testing outputs and editor settings
+scratch/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Numerical experiment results in runs/ may be tracked.
+
+# Locally regenerated large results and optional evaluation caches
+/runs/sensitivity/sensitivity.csv
+/runs/algorithm_comparison/equilibrium_cache_*.sqlite3

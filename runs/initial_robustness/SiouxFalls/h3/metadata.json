@@ -1,0 +1,61 @@
+{
+  "network": "SiouxFalls",
+  "initial_headway_min": 3.0,
+  "seed": 1,
+  "data_dir": "data",
+  "fingerprint": "bab17483d281934306edf90feb3ba6f6ca3dfaccb2c46b648b0f70252e0a6326",
+  "initial_f_veh_s": [
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274,
+    0.0055555556900799274
+  ],
+  "line_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "baseline_state": "runs/main_optimization/states_SiouxFalls.npz",
+  "proposed_parameters": {
+    "eta_U": 0.005,
+    "eta_L": 0.05,
+    "T_U": 1,
+    "T_L": 20,
+    "mu": 0.05,
+    "epsilon1": 0.001,
+    "epsilon2": 1e-05,
+    "max_design_iterations": 2000,
+    "gradient_clip_norm": null,
+    "checkpoint_lower": false
+  },
+  "device": "auto",
+  "dtype": "float32",
+  "budget_s": 10.0,
+  "continue_after_convergence": true,
+  "iteration_cap_disabled_for_experiment": true,
+  "runs": {
+    "Proposed": {
+      "stop_reason": "time_limit",
+      "optimization_time_s": 10.042580500045005
+    }
+  }
+}

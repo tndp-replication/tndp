@@ -1,0 +1,5 @@
+# Full experiment environment. Solver versions recorded in experiment outputs.
+-r requirements.txt
+cvxpy==1.9.4
+Mosek==11.2.9
+clarabel==0.11.1
